@@ -1,0 +1,128 @@
+@import 'tailwindcss';
+
+/* ── Brand palette ── */
+:root {
+  --color-cream: #fffbdc;
+  --color-green: #b6cf5f;
+  --color-navy: #004165;
+  --color-pink: #e6427b;
+
+  /* ── Semantic tokens ── */
+  --color-bg: var(--color-cream);
+  --color-surface: var(--color-cream);
+  --color-surface-alt: var(--color-green);
+  --color-foreground: var(--color-navy);
+  --color-primary: var(--color-navy);
+  --color-primary-foreground: var(--color-cream);
+  --color-accent: var(--color-pink);
+  --color-accent-foreground: var(--color-cream);
+  --color-highlight: var(--color-green);
+  --color-muted: #e8e4c8;
+  --color-border: var(--color-navy);
+  --color-border-accent: var(--color-pink);
+  --color-ring: var(--color-navy);
+}
+
+/* ── Base resets ── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-foreground);
+  font-family:
+    var(--font-sora),
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Utility layer ── */
+@utility bg-brand-cream {
+  background-color: var(--color-cream);
+}
+@utility bg-brand-green {
+  background-color: var(--color-green);
+}
+@utility bg-brand-navy {
+  background-color: var(--color-navy);
+}
+@utility bg-brand-pink {
+  background-color: var(--color-pink);
+}
+
+@utility text-brand-cream {
+  color: var(--color-cream);
+}
+@utility text-brand-green {
+  color: var(--color-green);
+}
+@utility text-brand-navy {
+  color: var(--color-navy);
+}
+@utility text-brand-pink {
+  color: var(--color-pink);
+}
+
+@utility border-brand-pink {
+  border-color: var(--color-pink);
+}
+@utility border-brand-navy {
+  border-color: var(--color-navy);
+}
+
+@utility bg-surface {
+  background-color: var(--color-surface);
+}
+@utility bg-surface-alt {
+  background-color: var(--color-surface-alt);
+}
+@utility text-foreground {
+  color: var(--color-foreground);
+}
+@utility text-accent {
+  color: var(--color-accent);
+}
+@utility bg-primary {
+  background-color: var(--color-primary);
+}
+@utility text-primary-fg {
+  color: var(--color-primary-foreground);
+}
+@utility bg-accent {
+  background-color: var(--color-accent);
+}
+@utility text-accent-fg {
+  color: var(--color-accent-foreground);
+}
+@utility bg-muted {
+  background-color: var(--color-muted);
+}
+@utility border-accent {
+  border-color: var(--color-border-accent);
+}
+@utility ring-primary {
+  --tw-ring-color: var(--color-ring);
+}
+
+@utility scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
